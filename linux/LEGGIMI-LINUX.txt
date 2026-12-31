@@ -1,0 +1,50 @@
+DOKAPON KINGDOM: CONNECT - TRADUZIONE ITALIANA per SteamOS / Arch Linux
+Versione 1.0 - mod gratuita e non ufficiale
+
+Il gioco gira con Proton: la traduzione modifica i file Windows del gioco.
+
+
+COSA SERVE
+- Il gioco su Steam, build 20204292, senza altre mod che modificano gli stessi file
+- La lingua del gioco impostata su inglese
+- Python 3 (su SteamOS c'è già; su Arch: sudo pacman -S python)
+- Circa 200 MB liberi durante l'installazione
+
+
+INSTALLAZIONE
+1. Su Steam Deck passa alla modalità Desktop.
+2. Estrai tutto lo zip in una cartella.
+3. Chiudi il gioco.
+4. Nella cartella estratta apri un terminale (in Dolphin: tasto destro in un punto vuoto >
+   "Apri terminale qui") e scrivi:
+
+       bash installa.sh
+
+Il gioco viene cercato da solo, anche sulla scheda SD. Se non si trova, ti viene chiesta
+la cartella. Puoi anche indicarla subito:
+
+       bash installa.sh --cartella "/percorso/Dokapon Kingdom Connect"
+
+
+TORNARE ALL'INGLESE
+       bash ripristina.sh
+In alternativa, da Steam: Proprietà > File installati > Verifica integrità dei file di gioco.
+
+
+DA SAPERE
+- Lo script è leggibile: dati/installa.py. Non serve la password di amministratore.
+- Modifica solo DkkStm.exe e assets/Data_eng.cpk, dopo averne salvato una copia in
+  "_originali_prima_della_traduzione". I salvataggi non vengono toccati.
+- Un aggiornamento del gioco rimette l'inglese.
+- Le scritte disegnate nelle immagini restano in inglese. Online non provato.
+- Questa versione non è ancora stata provata su uno Steam Deck o su Arch Linux: la logica
+  di installazione è stata provata solo su Windows, con copie dei file del gioco.
+
+
+Dokapon Kingdom, Dokapon Kingdom: Connect e i testi originali appartengono ai rispettivi
+proprietari. Serve una copia regolare del gioco. Uso a proprio rischio.
+
+
+ENGLISH
+Extract the zip, close the game and run "bash installa.sh" from the extracted folder.
+"bash ripristina.sh" restores English. Needs Python 3. Not yet tested on real Linux hardware.
