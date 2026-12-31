@@ -1,0 +1,60 @@
+﻿DOKAPON KINGDOM: CONNECT - TRADUZIONE ITALIANA (Steam)
+Versione 1.0 - mod gratuita e non ufficiale
+
+
+COSA FA
+Mette in italiano i testi del gioco: menu, creazione dei personaggi, dialoghi, aiuti,
+descrizioni di oggetti, armi, magie e mostri. Prende il posto della lingua inglese.
+
+I testi sono quelli della versione italiana ufficiale di Dokapon Kingdom per Wii (PAL),
+riportati tali e quali, errori compresi: per esempio "Loso, lo so..." è scritto così
+nell'originale. Le poche scritte che su Wii non esistevano sono state tradotte o composte
+a parte: l'elenco è in "Testi non presenti su Wii.txt".
+
+
+COSA SERVE
+- Il gioco su Steam per Windows, build 20204292, senza altre mod che modificano gli stessi file
+- La lingua del gioco impostata su inglese
+- Circa 200 MB liberi durante l'installazione
+
+
+INSTALLAZIONE
+1. Estrai TUTTO lo zip in una cartella qualsiasi (non aprire i file da dentro lo zip).
+2. Chiudi il gioco.
+3. Doppio clic su "Installa traduzione.bat".
+   Il gioco viene cercato da solo; se non si trova, ti viene chiesta la cartella.
+
+Se Windows mostra un avviso perché il file arriva da Internet: "Ulteriori informazioni" >
+"Esegui comunque". Lo script è leggibile: dati\installa.ps1.
+
+
+TORNARE ALL'INGLESE
+Doppio clic su "Ripristina originale.bat". In alternativa, da Steam: Proprietà >
+File installati > Verifica integrità dei file di gioco.
+
+
+DOPO UN AGGIORNAMENTO DEL GIOCO
+Steam rimette i file in inglese. Riprova a installare: se il gioco è cambiato, l'installatore
+se ne accorge e non tocca nulla; in quel caso serve una nuova versione della mod.
+
+
+COSA MODIFICA
+Solo due file: DkkStm.exe e assets\Data_eng.cpk. Prima ne salva una copia nella cartella
+"_originali_prima_della_traduzione" del gioco, poi controlla il risultato con le impronte SHA-256.
+I salvataggi non vengono toccati. Lo zip non contiene file del gioco, solo le differenze.
+
+
+COSE DA SAPERE
+- Le scritte disegnate nelle immagini restano in inglese: START, "'s TURN!", WEEK, nomi dei
+  luoghi sulla mappa, titoli di alcune finestre e dei capitoli.
+- Il gioco accetta nomi di 10 caratteri al massimo. "Giocatore 1" ne ha 11: se apri la
+  schermata del nome e confermi senza cambiarlo, perde l'ultima cifra. Basta scrivere il
+  proprio nome.
+- Il gioco online con la mod non è stato provato.
+
+
+CREDITI E DIRITTI
+Dokapon Kingdom e Dokapon Kingdom: Connect, compresi i testi italiani originali, appartengono
+ai rispettivi proprietari (STING, IDEA FACTORY, COMPILE HEART e gli altri aventi diritto).
+Questa mod è fatta da appassionati, non è approvata da loro e non si può vendere.
+Serve una copia regolare del gioco. Uso a proprio rischio.
