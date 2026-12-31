@@ -42,5 +42,6 @@ NOTES
 CREDITS AND RIGHTS
 Dokapon Kingdom and Dokapon Kingdom: Connect, including the original Italian text, belong to
 their respective owners (STING, IDEA FACTORY, COMPILE HEART and other rights holders).
-Fan-made, not endorsed by them, not for sale. You need a legitimate copy of the game.
+This mod was made 100% with Claude AI (Anthropic), not by the person sharing it.
+Not endorsed by the rights holders. You need a legitimate copy of the game.
 Use at your own risk.

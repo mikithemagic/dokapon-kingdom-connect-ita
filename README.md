@@ -1,5 +1,8 @@
 # Dokapon Kingdom: Connect - Traduzione italiana
 
+> **Questa mod è stata realizzata al 100% con Claude AI (Anthropic), non da me.** I testi italiani restano quelli ufficiali della versione Wii.
+> **This mod was made 100% with Claude AI (Anthropic), not by me.**
+
 Mod gratuita e non ufficiale che mette in italiano menu, creazione dei personaggi, dialoghi, aiuti e descrizioni. I testi sono quelli della versione italiana ufficiale di Dokapon Kingdom per Wii (PAL), riportati tali e quali, errori compresi. Le poche scritte nuove di Connect sono tradotte a parte (vedi `Testi non presenti su Wii.txt`).
 
 **Disponibile per Windows e per SteamOS / Arch Linux e distribuzioni simili** (la versione Linux non è ancora stata provata su hardware reale).

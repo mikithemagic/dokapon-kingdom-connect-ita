@@ -1,6 +1,8 @@
 ﻿DOKAPON KINGDOM: CONNECT - TRADUZIONE ITALIANA (Steam)
 Versione 1.0 - mod gratuita e non ufficiale
 
+REALIZZATA AL 100% CON CLAUDE AI (Anthropic), non da chi la condivide.
+
 
 COSA FA
 Mette in italiano i testi del gioco: menu, creazione dei personaggi, dialoghi, aiuti,
@@ -56,5 +58,6 @@ COSE DA SAPERE
 CREDITI E DIRITTI
 Dokapon Kingdom e Dokapon Kingdom: Connect, compresi i testi italiani originali, appartengono
 ai rispettivi proprietari (STING, IDEA FACTORY, COMPILE HEART e gli altri aventi diritto).
-Questa mod è fatta da appassionati e non è approvata da loro.
+La mod è stata realizzata al 100% con Claude AI (Anthropic): non l'ho fatta io che la condivido.
+I testi italiani restano quelli ufficiali della versione Wii. Non è approvata dai titolari dei diritti.
 Serve una copia regolare del gioco. Uso a proprio rischio.
