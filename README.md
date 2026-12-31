@@ -25,6 +25,9 @@ Per tornare all'inglese: `Ripristina originale.bat`.
 
 Free, unofficial Italian translation using the official Italian text of the PAL Wii version, typos included. Download the zip, extract it, close the game and run `Installa traduzione.bat`; run `Ripristina originale.bat` to undo. Steam build 20204292 only. Text inside images stays English. Online play has not been tested.
 
-## Crediti
+## Licenza
 
+Puoi copiare, modificare e ridistribuire liberamente questi file, senza chiedere permesso e senza citare nessuno ([CC0 1.0](LICENSE)). / Free to copy, modify and share, no attribution needed.
+
+La licenza non riguarda il gioco e i suoi testi originali:
 Dokapon Kingdom, Dokapon Kingdom: Connect e i testi originali appartengono ai rispettivi proprietari (STING, IDEA FACTORY, COMPILE HEART e gli altri aventi diritto).
