@@ -2,7 +2,17 @@
 
 Mod gratuita e non ufficiale che mette in italiano menu, creazione dei personaggi, dialoghi, aiuti e descrizioni. I testi sono quelli della versione italiana ufficiale di Dokapon Kingdom per Wii (PAL), riportati tali e quali, errori compresi. Le poche scritte nuove di Connect sono tradotte a parte (vedi `Testi non presenti su Wii.txt`).
 
-## Come si installa
+**Disponibile per Windows e per SteamOS / Arch Linux e distribuzioni simili** (la versione Linux non è ancora stata provata su hardware reale).
+
+## SteamOS / Arch Linux
+
+1. **Scarica:** **[zip per Linux](../../releases/latest/download/Dokapon_Kingdom_Connect_-_Traduzione_italiana_v1.0_Linux.zip)** (su Steam Deck in modalità Desktop).
+2. **Estrai tutto** lo zip, chiudi il gioco e lascia la lingua inglese.
+3. Nella cartella estratta apri un terminale e scrivi `bash installa.sh`.
+
+Per tornare all'inglese: `bash ripristina.sh`. Serve Python 3 (su Arch: `sudo pacman -S python`). Dettagli in [`linux/LEGGIMI-LINUX.txt`](linux/LEGGIMI-LINUX.txt).
+
+## Windows
 
 Serve il gioco su Steam per Windows (build 20204292), senza altre mod che modificano gli stessi file, e circa 200 MB liberi.
 
@@ -30,7 +40,7 @@ Un aggiornamento o la verifica dei file di Steam rimettono l'inglese: riavvia `I
 
 ## English
 
-Free, unofficial Italian translation using the official Italian text of the PAL Wii version, typos included. Download the zip, extract it, close the game and run `Installa traduzione.bat`; run `Ripristina originale.bat` to undo. Steam build 20204292 only. Text inside images stays English. Online play has not been tested.
+Free, unofficial Italian translation using the official Italian text of the PAL Wii version, typos included. Download the zip, extract it, close the game and run `Installa traduzione.bat`; run `Ripristina originale.bat` to undo. Steam build 20204292 only. For SteamOS / Arch Linux download the `_Linux.zip`, extract it and run `bash installa.sh` (`bash ripristina.sh` to undo); not yet tested on real Linux hardware. Text inside images stays English. Online play has not been tested.
 
 ## Licenza
 
