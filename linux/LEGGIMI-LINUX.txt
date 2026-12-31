@@ -1,6 +1,9 @@
 DOKAPON KINGDOM: CONNECT - TRADUZIONE ITALIANA per SteamOS / Arch Linux
 Versione 1.0 - mod gratuita e non ufficiale
 
+REALIZZATA AL 100% CON CLAUDE AI (Anthropic), non da chi la condivide.
+Made 100% with Claude AI, not by the person sharing it.
+
 Il gioco gira con Proton: la traduzione modifica i file Windows del gioco.
 
 
