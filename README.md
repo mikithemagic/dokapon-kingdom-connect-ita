@@ -2,21 +2,28 @@
 
 Mod gratuita e non ufficiale che mette in italiano menu, creazione dei personaggi, dialoghi, aiuti e descrizioni. I testi sono quelli della versione italiana ufficiale di Dokapon Kingdom per Wii (PAL), riportati tali e quali, errori compresi. Le poche scritte nuove di Connect sono tradotte a parte (vedi `Testi non presenti su Wii.txt`).
 
-## Download
+## Come si installa
 
-**[Scarica la versione 1.0](../../releases/latest/download/Dokapon_Kingdom_Connect_-_Traduzione_italiana_v1.0.zip)**
+Serve il gioco su Steam per Windows (build 20204292), senza altre mod che modificano gli stessi file, e circa 200 MB liberi.
 
-## Installazione
+1. **Scarica lo zip:** **[Traduzione italiana v1.0](../../releases/latest/download/Dokapon_Kingdom_Connect_-_Traduzione_italiana_v1.0.zip)**. Non usare il pulsante verde "Code" né "Source code".
+2. **Estrai tutto** lo zip in una cartella (tasto destro, "Estrai tutto..."). Non avviare i file da dentro lo zip.
+3. **Chiudi il gioco.** La lingua del gioco deve essere l'inglese: la traduzione ne prende il posto.
+4. **Doppio clic su `Installa traduzione.bat`** e aspetta il messaggio di conferma nella finestra. Il gioco viene cercato da solo; se non si trova, ti viene chiesta la cartella.
+5. **Avvia il gioco** da Steam: i testi sono in italiano.
 
-1. Estrai tutto lo zip in una cartella.
-2. Chiudi il gioco e imposta la lingua inglese.
-3. Doppio clic su `Installa traduzione.bat`.
+Se Windows mostra un avviso perché il file arriva da Internet: "Ulteriori informazioni" > "Esegui comunque". Lo script si può leggere in `dati\installa.ps1`.
 
-Per tornare all'inglese: `Ripristina originale.bat`.
+### Tornare all'inglese
+
+A gioco chiuso, doppio clic su `Ripristina originale.bat`. In alternativa, da Steam: Proprietà > File installati > Verifica integrità dei file di gioco.
+
+### Dopo un aggiornamento del gioco
+
+Un aggiornamento o la verifica dei file di Steam rimettono l'inglese: riavvia `Installa traduzione.bat`. Se il gioco è cambiato, l'installatore se ne accorge e non tocca nulla; in quel caso serve una nuova versione della mod.
 
 ## Da sapere
 
-- Per la versione Steam, build 20204292. Se il gioco viene aggiornato, l'installatore se ne accorge e non tocca nulla.
 - Le scritte disegnate nelle immagini (START, "'s TURN!", nomi dei luoghi, alcuni titoli) restano in inglese.
 - Il gioco online con la mod non è stato provato.
 - Lo zip non contiene file del gioco, solo le differenze. I salvataggi non vengono toccati.
